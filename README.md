@@ -2,6 +2,8 @@
 
 [Claude Code Playbook](https://docs.claude-hunt.com) 강의의 실습용 저장소입니다. Next.js 와 shadcn/ui 로 시작하는 작은 Todo 앱을 단계별로 발전시키며 Claude Code 사용법을 익힙니다.
 
+할 일을 추가·수정·삭제하고 카테고리별로 필터링할 수 있는 미니 Todo 앱이며, 다크 모드 토글(`d` 키)을 지원합니다.
+
 ## 관련 링크
 
 - 강의 본문: https://docs.claude-hunt.com
@@ -34,6 +36,17 @@ bun run start      # 빌드 결과 실행
 bun run lint       # ESLint
 bun run typecheck  # tsc --noEmit
 bun run format     # Prettier 포맷팅
+bun run test       # Vitest 테스트 실행
+bun run test:watch # Vitest watch 모드
+```
+
+## 프로젝트 구조
+
+```
+app/            # Next.js App Router (레이아웃, 페이지, 전역 스타일)
+components/     # Todo 기능 컴포넌트 및 components/ui (shadcn/ui)
+hooks/          # 커스텀 React 훅
+lib/            # 유틸리티 함수
 ```
 
 ## 챕터별 시작 브랜치
